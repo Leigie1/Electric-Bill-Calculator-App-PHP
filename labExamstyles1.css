@@ -1,0 +1,17 @@
+body{
+    background-color: aliceblue;
+}
+
+.container{
+    margin-top: 100px;
+    background-color: white;
+    padding: 30px;
+    max-width: 60%;
+}
+
+.custom-alert {
+    border-radius: 15px;       
+    font-family: 'Arial', sans-serif;
+    max-width: 60%;
+    margin: 20px auto;
+}
